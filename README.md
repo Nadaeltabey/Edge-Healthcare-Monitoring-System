@@ -1,2 +1,14 @@
-# Edge-Healthcare-Monitoring-System
-A lightweight simulation of edge computing in healthcare systems, demonstrating real-time patient monitoring, local data processing, and secure API communication. Built as part of training with healthcare.gammal.tech to showcase how edge devices can improve response time, reliability, and data privacy in medical environments.
+# Edge Healthcare Simulation Project
+
+This project simulates edge computing in healthcare using simple Python scripts.
+
+Developed as part of training with healthcare.gammal.tech.
+
+## Features
+- Simulated patient data
+- Local edge processing
+- Simple alert system
+- API simulation
+
+## Author
+Training Project - Edge Computing
